@@ -135,6 +135,10 @@ The demo returns the answer, source URL, memory ID, model name, and token usage.
 The localhost-only UI calls the same registered agent while also comparing
 BM25, dense vector, and hybrid RRF retrieval for the submitted question:
 
+[![Watch the deterministic RAG agent demo](https://img.youtube.com/vi/JuGf2lX_5OE/maxresdefault.jpg)](https://www.youtube.com/watch?v=JuGf2lX_5OE)
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=JuGf2lX_5OE).
+
 ```bash
 python3 scripts/demo_ui.py
 ```
