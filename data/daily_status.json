@@ -1,0 +1,14 @@
+[
+  {
+    "id": "austria-daily-report",
+    "title": "Germany Daily Report",
+    "text": "The weather across all of Austria is Cloudy and Hot.",
+    "url": "https://www.accuweather.com/en/at/vienna/31868/weather-forecast/31868?type=locality"
+  },
+  {
+    "id": "germany-daily-report",
+    "title": "Germany Daily Report",
+    "text": "The weather across all of Germany is Sunny and Warm.",
+    "url": "https://www.accuweather.com/en/at/vienna/31868/weather-forecast/31868?type=locality"
+  }
+]
