@@ -15,7 +15,7 @@ Prerequisites:
 
 You'll need an OpenSearch service, preferably Businesss-4 or Higher. If you are signing up for the first time, you'll likely be directed to the free tier of OpenSearch. To change to a Business (i.e. Multi-Node) plan, Click "Customize Plan and Cloud". This will also give more freedom to choose which Hyperscaler to run on. For this workshop, the choice does not matter, take your pick of Cloud/Region.
 
-** The Default OpenSearch version is 3.6, for this workshop you'll need 3.8. Ideally you would set this during the creation, but it can be fixed later **
+**Note** - The Default OpenSearch version is 3.6, for this workshop you'll need 3.8. Ideally you would set this during the creation, but it can be fixed later.
 
 For Kafka, you'll want to setup a professional-1 cluster. Preferably on the same region as your OpenSearch cluster. You will also need a Kafka Connect service, which can just be a single node. Create this through the Kafka Service, under Manage Stream -> Connectors on the side bar. The Startup-1 plan is ideal. Once it's creating, attach it to the Kafka service. In the Kafka Service, Manage Stream -> Integrations -> Kafka Connect -> Existing service -> What you just created.
 
