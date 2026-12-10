@@ -188,7 +188,7 @@ that it does not know instead of inventing an answer:
 ### A closer look at our agent config.
 If we now look at the deterministic_agent.py, we can see on line 69, we’re creating a specific type of agent, a conversational flow agent.
 
-In the OpenSearch docs for it, it specifically defines it as having a fixed flow, in this case, query the Index we created, and then synthesize using the external model (inkling-2-mini): https://docs.opensearch.org/latest/ml-commons-plugin/agents-tools/agents/index/ 
+In the [OpenSearch docs](https://docs.opensearch.org/latest/ml-commons-plugin/agents-tools/agents/index/ ) for it, it specifically defines it as having a fixed flow, in this case, query the Index we created, and then synthesize using the external model (inkling-2-mini): 
 
 We can also see that we are giving it access to the knowledge base we uploaded, and the remote model, including the prompt, which is all editable. Here we see why it returns exactly “I don't know based on the indexed documentation"
 
