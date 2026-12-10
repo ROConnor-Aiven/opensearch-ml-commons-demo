@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from typing import Any
 
 from local_model import cluster_models, load_dotenv, request, selected_model
@@ -13,8 +14,6 @@ from local_model import cluster_models, load_dotenv, request, selected_model
 AGENT_NAME = "opensearch-docs-deterministic-agent"
 INDEX = "talk-docs"
 EMBEDDING_FIELD = "embedding"
-REMOTE_MODEL_NAME = "aiven-claude-sonnet-5"
-
 
 def model_id(name: str) -> str:
     matches = [
@@ -60,7 +59,7 @@ def provision() -> str:
         return existing
 
     embedding_model_id = model_id(selected_model()["name"])
-    llm_model_id = model_id(REMOTE_MODEL_NAME)
+    llm_model_id = model_id(os.getenv("LLM_MODEL_NAME"))
     result = request(
         "POST",
         "/_plugins/_ml/agents/_register",
